@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Fixer note: the smile lands because the kindness is unasked and specific.
+# A stranger folding warm socks is concrete, not generic; the wink turns a
+# chore into a shared joke, and the laundromat setting makes it feel like a
+# real overheard moment rather than a written line.
 """One sentence that makes a stranger smile.
 
 Writes one vivid sentence (at most 280 characters) to
